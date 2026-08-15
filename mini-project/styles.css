@@ -1,0 +1,137 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #e8f5e9, #e3f2fd);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 15px;
+  color: #222;
+}
+
+main {
+  width: 100%;
+  max-width: 650px;
+  background: #ffffff;
+  padding: 35px;
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+}
+
+h1 {
+  text-align: center;
+  font-size: 36px;
+  margin-bottom: 25px;
+  color: #1b5e20;
+}
+
+form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+input {
+  flex: 1;
+  padding: 14px 16px;
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  font-size: 16px;
+  outline: none;
+  transition: 0.3s;
+}
+
+input:focus {
+  border-color: #43a047;
+  box-shadow: 0 0 0 3px rgba(67, 160, 71, 0.15);
+}
+
+button {
+  padding: 14px 22px;
+  border: none;
+  border-radius: 10px;
+  background: #2e7d32;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #1b5e20;
+  transform: translateY(-2px);
+}
+
+#facts {
+  min-height: 200px;
+  padding: 25px;
+  background: #f8fff8;
+  border-radius: 15px;
+  border: 1px solid #e0eee0;
+  line-height: 2;
+  font-size: 17px;
+}
+
+#facts div {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 10px 0;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+#facts div:last-of-type {
+  border-bottom: none;
+}
+
+#facts strong {
+  color: #1b5e20;
+}
+
+#facts span {
+  text-align: right;
+  color: #444;
+}
+
+#facts img {
+  display: block;
+  width: 220px;
+  max-width: 100%;
+  margin: 25px auto 5px;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+@media (max-width: 600px) {
+  main {
+    padding: 25px 20px;
+  }
+
+  h1 {
+    font-size: 30px;
+  }
+
+  form {
+    flex-direction: column;
+  }
+
+  button {
+    width: 100%;
+  }
+
+  #facts div {
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  #facts span {
+    text-align: left;
+  }
+}
